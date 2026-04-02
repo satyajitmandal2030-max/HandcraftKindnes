@@ -1,0 +1,50 @@
+[
+    {
+        "id": "prod_001",
+        "title": "Winter Scarf",
+        "price": 100,
+        "category_id": "winter",
+        "image_url": "uploads/banner1.png",
+        "description": "Cozy warm scarf."
+    },
+    {
+        "id": "prod_002",
+        "title": "Hand Glaps",
+        "price": 500,
+        "category_id": "winter",
+        "image_url": "uploads/banner2.png",
+        "description": "Soft woolen gloves."
+    },
+    {
+        "id": "prod_003",
+        "title": "Children Shoo",
+        "price": 400,
+        "category_id": "toys",
+        "image_url": "uploads/banner3.png",
+        "description": "Cute shoes for toddlers."
+    },
+    {
+        "id": "prod_004",
+        "title": "Flower Degine",
+        "price": 1600,
+        "category_id": "home",
+        "image_url": "uploads/banner1.png",
+        "description": "Handcrafted flowers."
+    },
+    {
+        "id": "prod_005",
+        "title": "Single Heart",
+        "price": 600,
+        "category_id": "gifts",
+        "image_url": "uploads/banner2.png",
+        "description": "Perfect gift."
+    },
+    {
+        "id": "prod_006",
+        "title": "Two Heart",
+        "price": 900,
+        "category_id": "gifts",
+        "image_url": "uploads/banner3.png",
+        "description": "Double heart design."
+    }
+]
